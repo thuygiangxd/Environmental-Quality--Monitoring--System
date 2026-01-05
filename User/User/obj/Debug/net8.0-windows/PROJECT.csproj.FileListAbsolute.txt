@@ -1,0 +1,983 @@
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+D:\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+D:\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+D:\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+D:\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+D:\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+D:\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+D:\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+D:\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+D:\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+D:\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+D:\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+D:\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+D:\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+D:\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+D:\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+D:\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+D:\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+D:\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+D:\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+D:\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+D:\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+D:\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+D:\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+D:\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+D:\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+D:\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\PC\Downloads\PROJECT1\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+D:\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+D:\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\acer\Documents\PROJECT1\PROJECT1\PROJECT1\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.sourcelink.json
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\acer\Documents\FinalSE\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\PC\Downloads\ver2_1\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.exe
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.deps.json
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.runtimeconfig.json
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\DnsClient.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.barcodes.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-connector.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.forms.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.io.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.kernel.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.layout.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.pdfa.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.pdfua.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.sign.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.styledxmlparser.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.svg.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.bouncy-castle-adapter.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.commons.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itext.html2pdf.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itextsharp.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\itextsharp.xmlworker.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Authorization.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cors.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Localization.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.Razor.Host.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Globalization.CultureInfoCache.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.ObjectPool.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.PlatformAbstractions.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Extensions.WebEncoders.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Microsoft.Net.Http.Headers.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.DocumentObjectModel.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.Rendering.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\MigraDoc.RtfRendering.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\BouncyCastle.Crypto.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\RazorPDFCore.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\SharpCompress.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\Snappier.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.Utilities.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\WinForms.DataVisualization.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.DocumentObjectModel.resources.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.Rendering.resources.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\bin\Debug\net8.0-windows\de\MigraDoc.RtfRendering.resources.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.AssemblyReference.cache
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.checkEmailLabel.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.CustomPanel.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.dangkiDNmoi.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.ForgotPwd.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HopDong.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.hopdongItem.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangDangKiHopDong.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.HoSoKhachHangHopDong.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangItem.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKhachHangXuLyMau.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDN.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.HoSoKHDKDNItem.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.NhapThongSo.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongBao.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.ThongTinDoanhNghiep.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormPDF.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.LoginForm.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Main1.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.MongoDBChartApp.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.Properties.Resources.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetEmailLabel.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.resetPwdLabel.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\CustomControls.RJControls.RJTextBox.resources
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.GenerateResource.cache
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfoInputs.cache
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.AssemblyInfo.cs
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.CoreCompileInputs.cache
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.sourcelink.json
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.csproj.Up2Date
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\refint\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.pdb
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.genruntimeconfig.cache
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\ref\PROJECT.dll
+C:\Users\acer\Documents\FinalSE\ver2_1 (2)\ver2_1\PROJECT\obj\Debug\net8.0-windows\PROJECT.FormControl.XuLyMauMain_readonly.resources

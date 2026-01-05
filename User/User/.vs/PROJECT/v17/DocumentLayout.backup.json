@@ -1,0 +1,906 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\xulymaumain_readonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\xulymaumain_readonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\xulymaumain_readonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\xulymaumain_readonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\main1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:main1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hopdongitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hopdongitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hopdongitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hopdongitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\xulymaumain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\xulymaumain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\thongtindoanhnghiep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\thongtindoanhnghiep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\nhapthongso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\nhapthongso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhdkdnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhdkdnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhdkdn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhdkdn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhachhangxulymau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangxulymau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhachhangitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhachhanghopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhanghopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formcontrol\\hosokhachhangdangkihopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangdangkihopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\xulymaumain_readonly.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\xulymaumain_readonly.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\XuLyMauMain_readonly.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\PROJECT\\XuLyMauMain_readonly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\mongodbchartapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:mongodbchartapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhangxulymau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangxulymau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\mongodbchartapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:mongodbchartapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\formpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formpdf.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formpdf.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhanghopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhanghopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhangdangkihopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangdangkihopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\nhapthongso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\nhapthongso.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhangxulymau.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangxulymau.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\main1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:main1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:resetemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetpwdlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:resetpwdlabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\thongbao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\thongbao.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\forgotpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:forgotpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\model\\contractmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:model\\contractmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\checkemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:checkemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\xulymaumain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\xulymaumain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhdkdn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhdkdn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhanghopdong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhanghopdong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\dangkidnmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:dangkidnmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\dangkidnmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:dangkidnmoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hopdong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hopdong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\resetemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:resetemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\forgotpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:forgotpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\checkemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:checkemaillabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\thongtindoanhnghiep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\thongtindoanhnghiep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhdkdnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhdkdnitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|c:\\users\\acer\\documents\\finalse\\ver2_1 (2)\\ver2_1\\project\\formcontrol\\hosokhachhangitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5596896D-E7E2-4E43-806A-F825B4D9E43C}|PROJECT.csproj|solutionrelative:formcontrol\\hosokhachhangitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 494,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MongoDBChartApp.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\MongoDBChartApp.cs",
+              "RelativeDocumentMoniker": "MongoDBChartApp.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\MongoDBChartApp.cs",
+              "RelativeToolTip": "MongoDBChartApp.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAMwFgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:12:59.361Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Main1.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Main1.cs",
+              "RelativeDocumentMoniker": "Main1.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Main1.cs",
+              "RelativeToolTip": "Main1.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAWwC4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:54:32.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "XuLyMauMain_readonly.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.cs",
+              "RelativeDocumentMoniker": "FormControl\\XuLyMauMain_readonly.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.cs [Design]",
+              "RelativeToolTip": "FormControl\\XuLyMauMain_readonly.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:54:26.071Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XuLyMauMain_readonly.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.cs",
+              "RelativeDocumentMoniker": "FormControl\\XuLyMauMain_readonly.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.cs",
+              "RelativeToolTip": "FormControl\\XuLyMauMain_readonly.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAASwIoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:54:24.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "XuLyMauMain_readonly.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\XuLyMauMain_readonly.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain_readonly.Designer.cs",
+              "RelativeToolTip": "FormControl\\XuLyMauMain_readonly.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:49:12.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "XuLyMauMain_readonly.Designer.cs",
+              "DocumentMoniker": "D:\\PROJECT\\XuLyMauMain_readonly.Designer.cs",
+              "ToolTip": "D:\\PROJECT\\XuLyMauMain_readonly.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:44:48.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "XuLyMauMain_readonly.cs",
+              "DocumentMoniker": "D:\\PROJECT\\XuLyMauMain_readonly.cs",
+              "ToolTip": "D:\\PROJECT\\XuLyMauMain_readonly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:44:48.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "XuLyMauMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain.cs",
+              "RelativeDocumentMoniker": "FormControl\\XuLyMauMain.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain.cs [Design]",
+              "RelativeToolTip": "FormControl\\XuLyMauMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:40:54.696Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HoSoKhachHangXuLyMau.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangXuLyMau.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangXuLyMau.cs",
+              "ViewState": "AgIAAOUCAAAAAAAAAAAswPECAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T03:29:43.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NhapThongSo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\NhapThongSo.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\NhapThongSo.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\NhapThongSo.Designer.cs",
+              "RelativeToolTip": "FormControl\\NhapThongSo.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAswHYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T01:47:56.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HoSoKhachHangXuLyMau.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangXuLyMau.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.Designer.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangXuLyMau.Designer.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAWwD4BAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T01:17:34.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "XuLyMauMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\XuLyMauMain.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\XuLyMauMain.Designer.cs",
+              "RelativeToolTip": "FormControl\\XuLyMauMain.Designer.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAWwG4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:06:32.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HoSoKhachHangHopDong.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangHopDong.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.Designer.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangHopDong.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T13:32:56.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "HopDong.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\HopDong.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.Designer.cs",
+              "RelativeToolTip": "FormControl\\HopDong.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAWwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T12:11:01.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ThongBao.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.cs",
+              "RelativeDocumentMoniker": "FormControl\\ThongBao.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.cs",
+              "RelativeToolTip": "FormControl\\ThongBao.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAIwH4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:33:20.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAF8NAAAAAAAAAAApwFQNAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2024-11-09T15:01:30.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ContractModel.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Model\\ContractModel.cs",
+              "RelativeDocumentMoniker": "Model\\ContractModel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Model\\ContractModel.cs",
+              "RelativeToolTip": "Model\\ContractModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T15:01:52.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ThongBao.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.Designer.cs",
+              "RelativeDocumentMoniker": "FormControl\\ThongBao.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.Designer.cs",
+              "RelativeToolTip": "FormControl\\ThongBao.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwMMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T15:31:28.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "resetEmailLabel.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetEmailLabel.cs",
+              "RelativeDocumentMoniker": "resetEmailLabel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetEmailLabel.cs",
+              "RelativeToolTip": "resetEmailLabel.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T12:01:07.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwFEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T12:00:17.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "dangkiDNmoi.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\dangkiDNmoi.cs",
+              "RelativeDocumentMoniker": "dangkiDNmoi.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\dangkiDNmoi.cs",
+              "RelativeToolTip": "dangkiDNmoi.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:59:38.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "checkEmailLabel.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\checkEmailLabel.cs",
+              "RelativeDocumentMoniker": "checkEmailLabel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\checkEmailLabel.cs",
+              "RelativeToolTip": "checkEmailLabel.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswCQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:59:26.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "HoSoKhachHangItem.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangItem.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangItem.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:56:07.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "hopdongItem.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\hopdongItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\hopdongItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\hopdongItem.cs",
+              "RelativeToolTip": "FormControl\\hopdongItem.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAywCEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:54:22.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HoSoKhachHangHopDong.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangHopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangHopDong.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T09:04:02.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ThongTinDoanhNghiep.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongTinDoanhNghiep.cs",
+              "RelativeDocumentMoniker": "FormControl\\ThongTinDoanhNghiep.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongTinDoanhNghiep.cs",
+              "RelativeToolTip": "FormControl\\ThongTinDoanhNghiep.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T08:50:33.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormPDF.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.cs",
+              "RelativeDocumentMoniker": "FormPDF.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.cs",
+              "RelativeToolTip": "FormPDF.cs",
+              "ViewState": "AgIAADwCAAAAAAAAAAAwwEUCAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T01:17:34.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HopDong.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.cs",
+              "RelativeToolTip": "FormControl\\HopDong.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAD4v7UAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:45:17.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormPDF.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.Designer.cs",
+              "RelativeDocumentMoniker": "FormPDF.Designer.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.Designer.cs",
+              "RelativeToolTip": "FormPDF.Designer.cs",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAWwH8BAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T01:18:42.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "HoSoKHDKDNItem.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDNItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKHDKDNItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDNItem.cs",
+              "RelativeToolTip": "FormControl\\HoSoKHDKDNItem.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAADUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:59:29.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HoSoKhachHangDangKiHopDong.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwHQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:39:22.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "HoSoKHDKDN.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDN.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKHDKDN.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDN.cs",
+              "RelativeToolTip": "FormControl\\HoSoKHDKDN.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwJ8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:31:21.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ForgotPwd.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\ForgotPwd.cs",
+              "RelativeDocumentMoniker": "ForgotPwd.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\ForgotPwd.cs",
+              "RelativeToolTip": "ForgotPwd.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwDsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:26:16.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Main1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Main1.cs",
+              "RelativeDocumentMoniker": "Main1.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\Main1.cs [Design]",
+              "RelativeToolTip": "Main1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:46:03.645Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThongBao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.cs",
+              "RelativeDocumentMoniker": "FormControl\\ThongBao.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongBao.cs [Design]",
+              "RelativeToolTip": "FormControl\\ThongBao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:30:40.814Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NhapThongSo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\NhapThongSo.cs",
+              "RelativeDocumentMoniker": "FormControl\\NhapThongSo.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\NhapThongSo.cs [Design]",
+              "RelativeToolTip": "FormControl\\NhapThongSo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:30:38.789Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T15:02:38.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MongoDBChartApp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\MongoDBChartApp.cs",
+              "RelativeDocumentMoniker": "MongoDBChartApp.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\MongoDBChartApp.cs [Design]",
+              "RelativeToolTip": "MongoDBChartApp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T12:00:57.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HoSoKhachHangItem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangItem.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:56:06.643Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HoSoKhachHangHopDong.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangHopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangHopDong.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangHopDong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:55:25.332Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HoSoKhachHangDangKiHopDong.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangDangKiHopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangDangKiHopDong.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangDangKiHopDong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T09:03:55.145Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "hopdongItem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\hopdongItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\hopdongItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\hopdongItem.cs [Design]",
+              "RelativeToolTip": "FormControl\\hopdongItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T08:53:38.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HoSoKhachHangXuLyMau.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKhachHangXuLyMau.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKhachHangXuLyMau.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKhachHangXuLyMau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:29:17.712Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormPDF.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.cs",
+              "RelativeDocumentMoniker": "FormPDF.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormPDF.cs [Design]",
+              "RelativeToolTip": "FormPDF.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:27:35.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HoSoKHDKDNItem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDNItem.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKHDKDNItem.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDNItem.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKHDKDNItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:30:22.892Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HopDong.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.cs",
+              "RelativeDocumentMoniker": "FormControl\\HopDong.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HopDong.cs [Design]",
+              "RelativeToolTip": "FormControl\\HopDong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:45:15.528Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "resetPwdLabel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetPwdLabel.cs",
+              "RelativeDocumentMoniker": "resetPwdLabel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetPwdLabel.cs [Design]",
+              "RelativeToolTip": "resetPwdLabel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:37:47.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "resetEmailLabel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetEmailLabel.cs",
+              "RelativeDocumentMoniker": "resetEmailLabel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\resetEmailLabel.cs [Design]",
+              "RelativeToolTip": "resetEmailLabel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:37:46.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "dangkiDNmoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\dangkiDNmoi.cs",
+              "RelativeDocumentMoniker": "dangkiDNmoi.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\PROJECT\\dangkiDNmoi.cs [Design]*",
+              "RelativeToolTip": "..\\..\\..\\PROJECT\\dangkiDNmoi.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:37:35.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThongTinDoanhNghiep.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongTinDoanhNghiep.cs",
+              "RelativeDocumentMoniker": "FormControl\\ThongTinDoanhNghiep.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\ThongTinDoanhNghiep.cs [Design]",
+              "RelativeToolTip": "FormControl\\ThongTinDoanhNghiep.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:30:46.18Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoSoKHDKDN.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDN.cs",
+              "RelativeDocumentMoniker": "FormControl\\HoSoKHDKDN.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\FormControl\\HoSoKHDKDN.cs [Design]",
+              "RelativeToolTip": "FormControl\\HoSoKHDKDN.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:29:19.501Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "checkEmailLabel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\checkEmailLabel.cs",
+              "RelativeDocumentMoniker": "checkEmailLabel.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\PROJECT\\checkEmailLabel.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\PROJECT\\checkEmailLabel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:27:37.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ForgotPwd.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\Documents\\FinalSE\\ver2_1 (2)\\ver2_1\\PROJECT\\ForgotPwd.cs",
+              "RelativeDocumentMoniker": "ForgotPwd.cs",
+              "ToolTip": "C:\\Users\\acer\\Documents\\FinalSE\\PROJECT\\ForgotPwd.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\PROJECT\\ForgotPwd.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T00:26:09.733Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 361,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
